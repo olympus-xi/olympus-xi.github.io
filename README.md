@@ -6,9 +6,9 @@
 
 ## 🔗 ลิงก์
 
-- **เว็บที่เผยแพร่:** https://saharatyokthuan.github.io/
-- **บัญชี:** https://github.com/saharatyokthuan
-- **ชุมชน (Discussions):** https://github.com/olympus-xi/community/discussions
+- **เว็บที่เผยแพร่:** https://olympus-xi.github.io/
+- **บัญชี:** https://github.com/olympus-xi
+- **ชุมชน (Discussions):** https://github.com/olympus-xi/community
 
 ## 🧱 เทคโนโลยี
 
